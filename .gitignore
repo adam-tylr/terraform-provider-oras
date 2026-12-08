@@ -1,0 +1,32 @@
+# Binaries
+terraform-provider-oras
+terraform-provider-oras_*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test / build outputs
+*.test
+*.out
+dist/
+
+# Terraform working files
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
